@@ -2,7 +2,7 @@ import { HomePage } from './pages/homepage'
 import { CheckoutPage } from './pages/CheckoutPage';
 import { OrdersPage } from './pages/OrdersPage';
 import './App.css'
-import { Routes, Route } from 'react-router';
+import { Routes, Route } from 'react-router-dom';
 import { TrackingPage } from './pages/TrackingPage';
 import { useEffect, useState} from 'react';
 import axios from 'axios';
@@ -11,7 +11,7 @@ function App() {
   const[cart, setCart] = useState([]);
 
    useEffect(() => {
-        axios.get('/api/cart-items')
+        axios.get('/api/cart-items?expand=product')
           .then((response) => {
            setCart(response.data);
           });
