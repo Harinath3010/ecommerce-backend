@@ -1,6 +1,6 @@
-import { HomePage } from './pages/homepage'
-import { CheckoutPage } from './pages/CheckoutPage';
-import { OrdersPage } from './pages/OrdersPage';
+import { HomePage } from './pages/home/homepage'
+import { CheckoutPage } from './pages/checkout/CheckoutPage';
+import { OrdersPage } from './pages/orders/OrdersPage';
 import './App.css'
 import { Routes, Route } from 'react-router-dom';
 import { TrackingPage } from './pages/TrackingPage';
